@@ -1,0 +1,20 @@
+{
+  "jobs": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "name": "示例任务",
+      "sources": [
+        "C:\\Users\\YourName\\Documents",
+        "D:\\Projects\\my-app"
+      ],
+      "dest_root": "D:\\Backups\\my-app",
+      "auto_enabled": false,
+      "schedule": {
+        "mode": "daily",
+        "interval_minutes": 60,
+        "daily_time": "03:00"
+      },
+      "last_backup_at": ""
+    }
+  ]
+}

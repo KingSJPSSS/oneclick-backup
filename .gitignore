@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# 用户本地配置（含备份路径，勿提交）
+config.json
+OneClickBackup_tasks.json
+*.log
+
+# PyInstaller 产物
+build/
+dist/
+*.spec.bak
+
+# OS
+.DS_Store
+Thumbs.db
